@@ -1,10 +1,11 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/lasthuman_github.png" alt="LASTHUMAN Foundation" width="320">
+  <img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/lasthuman_github.png" alt="LASTHUMAN Foundation" width="480">
 </p>
 
 <h1 align="center">Foundation LastHuman</h1>
 
-<p align="center"><strong>Protecting, redefining and advancing the role of humanity in the age of AI</strong><br><em>For humans. With humans. Around humans.</em></p>
+<p align="center"><strong>Protecting, redefining and advancing the role of humanity in the age of AI</strong></p>
+<p align="center"><em>For humans. With humans. Around humans.</em></p>
 
 <p align="center">
   <a href="https://lasthuman.today/">Website</a> ·
@@ -15,6 +16,8 @@
   <a href="https://www.facebook.com/lasthuman.today">Facebook</a> ·
   <a href="https://www.researchgate.net/profile/Ava-Brill">ResearchGate</a>
 </p>
+
+---
 
 <h2 align="center">Ten questions to ask before you trust an AI</h2>
 
@@ -36,11 +39,11 @@
 ## Try one in a minute
 
 ```
-pip install git+https://github.com/Foundation-LastHuman/lasthuman-verify
-lasthuman-verify example
+pip install git+https://github.com/Foundation-LastHuman/lasthuman-canary
+lasthuman-canary example
 ```
 
-You need Python 3.10 or newer and git. No account, no API key: the example runs on built-in data, on your own computer. Every tool has one. Put the name from another card in place of `verify`.
+You need Python 3.10 or newer and git. No account, no API key: the example runs on built-in data, on your own computer. Every tool has one. Put the name from another card in place of `canary`.
 
 <details>
 <summary><strong>What each tool gives you</strong></summary>
@@ -58,31 +61,32 @@ You need Python 3.10 or newer and git. No account, no API key: the example runs 
 
 </details>
 
-## Who we are
+---
+
+## About
 
 LASTHUMAN Foundation (Fundacja LastHuman) is an independent global think tank based in Warsaw, Poland, operating internationally to protect and advance the role of humanity in the age of artificial intelligence. We work to ensure that technology strengthens human agency, dignity and freedom.
 
-> Our mission is to build a future where AI and advanced technologies are developed *for* humans, *with* humans and *around* humans. Technology should serve humanity, never replace it.
+The Foundation operates under the Polish Act on Foundations of 6 April 1984 and is registered in the National Court Register under KRS 0001228457. Its statute is public: [Foundation Statute (PDF)](https://lasthuman.today/assets/statut-lasthuman-2026.pdf). No member of the Management Board receives remuneration for serving on the Foundation's governing bodies, nor for creating texts, graphics, designs, films, educational materials or other works for the Foundation.
 
-**Our vision for 2030**
+Our work is open by default. The tools, research and educational resources we produce are meant to stay accessible to practitioners, researchers, policymakers and the public alike.
+
+## Mission
+
+Our mission is to build a future where AI and advanced technologies are developed *for* humans, *with* humans and *around* humans. Technology should serve humanity, never replace it.
+
+## 2030 vision
 
 - AI aligned with human values
 - Inclusive access to technological progress
 - Strong democratic governance of emerging technologies
 - Human creativity amplified, not displaced
 
-Our work is open by default. The tools, research and educational resources we produce are meant to stay accessible to practitioners, researchers, policymakers and the public alike. This organization is the home of the Foundation's open work: tooling, research code and public resources.
-
-## What we do
+## Programs
 
 The Foundation runs six programs: three core programs and three community programs. Each program has four priorities.
 
-**Core programs:** [Responsible AI & Ethics](https://lasthuman.today/responsible-ai) · [AI Safety Research](https://lasthuman.today/ai-safety) · [Technology Policy](https://lasthuman.today/tech-policy)
-
-**Community programs:** [Education & Digital Transformation](https://lasthuman.today/digital-transformation) · [Social Impact & Digital Inclusion](https://lasthuman.today/social-impact) · [Human-Centered Technology Design](https://lasthuman.today/human-design)
-
-<details>
-<summary><strong>The six programs and their priorities</strong></summary>
+### Core programs
 
 #### [Responsible AI & Ethics](https://lasthuman.today/responsible-ai)
 Shaping ethical frameworks and guidelines for AI development that prioritize human values and societal benefit.
@@ -96,6 +100,8 @@ Investigating AI alignment, robustness and safety mechanisms to ensure artificia
 Influencing international technology policy through research, advocacy and collaboration with policymakers worldwide.
 **Priorities:** AI Regulation · Digital Rights · Data Governance · International Cooperation
 
+### Community programs
+
 #### [Education & Digital Transformation](https://lasthuman.today/digital-transformation)
 Supporting individuals and communities navigating digital transformation with education, resources and guidance.
 **Priorities:** Businesses · Schools · NGOs · Citizens
@@ -108,10 +114,7 @@ Developing programs that address the digital divide and algorithmic bias, and en
 Designing systems and solutions that put people first, ensuring technology serves human needs and aspirations.
 **Priorities:** Human-Centered AI Systems · Ethical AI Experiences · User Trust and AI Adoption · Inclusive Design
 
-</details>
-
-<details>
-<summary><strong>How we work</strong></summary>
+## How we work
 
 - Conducting and funding research on AI safety, technology ethics and AI's impact on society
 - Organizing conferences, seminars, workshops, training, exhibitions and hackathons
@@ -125,14 +128,9 @@ Designing systems and solutions that put people first, ensuring technology serve
 - Creating mentoring and acceleration programs for innovators working on responsible AI
 - Providing consulting and advisory services on AI ethics and responsible deployment
 
-</details>
+## Repositories
 
-<details>
-<summary><strong>Legal form and statute</strong></summary>
-
-The Foundation operates under the Polish Act on Foundations of 6 April 1984 and is registered in the National Court Register under KRS 0001228457. Its statute is public: [Foundation Statute (PDF)](https://lasthuman.today/assets/statut-lasthuman-2026.pdf). No member of the Management Board receives remuneration for serving on the Foundation's governing bodies, nor for creating texts, graphics, designs, films, educational materials or other works for the Foundation.
-
-</details>
+This organization is the home of the Foundation's open work: tooling, research code and public resources. Explore the repositories to see what we are building.
 
 ## Get involved
 
