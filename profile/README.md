@@ -1,4 +1,18 @@
 <p align="center">
+  <a href="https://github.com/Foundation-LastHuman"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/bar/foundation-here.svg" height="36" alt="Foundation (this page)"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-canary#readme"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/bar/canary.svg" height="36" alt="Canary"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-evidence#readme"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/bar/evidence.svg" height="36" alt="Evidence"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-forget#readme"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/bar/forget.svg" height="36" alt="Forget"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-leak#readme"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/bar/leak.svg" height="36" alt="Leak"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-oversight#readme"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/bar/oversight.svg" height="36" alt="Oversight"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-permit#readme"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/bar/permit.svg" height="36" alt="Permit"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-redteam#readme"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/bar/redteam.svg" height="36" alt="RedTeam"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-skills#readme"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/bar/skills.svg" height="36" alt="Skills"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-swarm#readme"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/bar/swarm.svg" height="36" alt="Swarm"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-verify#readme"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/bar/verify.svg" height="36" alt="Verify"></a>
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/lasthuman_github.png" alt="LASTHUMAN Foundation" width="480">
 </p>
 
