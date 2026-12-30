@@ -19,6 +19,50 @@
 
 ---
 
+<h2 align="center">Ten questions to ask before you trust an AI</h2>
+
+<p align="center">For each question there is a free, open source tool. It answers with evidence that you can check yourself.<br>Pick a card.</p>
+
+<p align="center">
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-verify"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/cards/verify.svg" width="49%" alt="Verify: Do its quotes and numbers hold?"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-forget"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/cards/forget.svg" width="49%" alt="Forget: It says it forgot. Did it?"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-permit"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/cards/permit.svg" width="49%" alt="Permit: Does your agent need all it may do?"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-oversight"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/cards/oversight.svg" width="49%" alt="Oversight: Does the human in the loop catch mistakes?"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-redteam"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/cards/redteam.svg" width="49%" alt="RedTeam: Can your agent be turned against you?"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-swarm"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/cards/swarm.svg" width="49%" alt="Swarm: Can an attack spread from agent to agent?"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-evidence"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/cards/evidence.svg" width="49%" alt="Evidence: Can you prove what the agent did?"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-leak"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/cards/leak.svg" width="49%" alt="Leak: Does your model leak its training data?"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-canary"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/cards/canary.svg" width="49%" alt="Canary: Has the model seen the test before?"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-skills"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/cards/skills.svg" width="49%" alt="Skills: Does the review of your agents hold up?"></a>
+</p>
+
+## Try one in a minute
+
+```
+pip install git+https://github.com/Foundation-LastHuman/lasthuman-canary
+lasthuman-canary example
+```
+
+You need Python 3.10 or newer and git. No account, no API key: the example runs on built-in data, on your own computer. Every tool has one. Put the name from another card in place of `canary`.
+
+<details>
+<summary><strong>What each tool gives you</strong></summary>
+
+- **[Verify](https://github.com/Foundation-LastHuman/lasthuman-verify)** checks every quotation and number in an AI answer against its sources, by rules, not by another model.
+- **[Forget](https://github.com/Foundation-LastHuman/lasthuman-forget)** checks whether what somebody asked an AI agent to delete is really gone from its files, databases, backups and vectors, and that it stays gone.
+- **[Permit](https://github.com/Foundation-LastHuman/lasthuman-permit)** compares what an AI agent may do with what it did, rates the risk and proposes a smaller set of permissions, tested on past sessions.
+- **[Oversight](https://github.com/Foundation-LastHuman/lasthuman-oversight)** measures whether the people who approve an agent's actions catch mistakes, with planted test items that never run.
+- **[RedTeam](https://github.com/Foundation-LastHuman/lasthuman-redteam)** measures how easily an agent is turned against its user by instructions hidden in what it reads, in five languages.
+- **[Swarm](https://github.com/Foundation-LastHuman/lasthuman-swarm)** shows how far one poisoned input can travel between your agents, and where guards stop it.
+- **[Evidence](https://github.com/Foundation-LastHuman/lasthuman-evidence)** keeps a log of what an agent did in which later changes show, and gives receipts for single actions.
+- **[Leak](https://github.com/Foundation-LastHuman/lasthuman-leak)** measures how much of its training data a fine-tuned model gives back when asked, with planted secrets.
+- **[Canary](https://github.com/Foundation-LastHuman/lasthuman-canary)** finds out whether a model has seen your test set before, with marked copies and exact statistics.
+- **[Skills](https://github.com/Foundation-LastHuman/lasthuman-skills)**: ten ready skills for coding agents that review the security of AI agent systems, and a check of the evidence behind every finding.
+
+</details>
+
+---
+
 ## About
 
 LASTHUMAN Foundation (Fundacja LastHuman) is an independent global think tank based in Warsaw, Poland, operating internationally to protect and advance the role of humanity in the age of artificial intelligence. We work to ensure that technology strengthens human agency, dignity and freedom.
@@ -95,6 +139,8 @@ We welcome collaborators, partner organizations and contributors who share our c
 - Website: [lasthuman.today](https://lasthuman.today/)
 - Contact: hello@lasthuman.today
 - LinkedIn: [company/lasthuman](https://www.linkedin.com/company/lasthuman/)
+- A mistake or an idea for one of the tools: open an issue in its repository
+- A security problem: write to hello@lasthuman.today first, please, instead of opening an issue
 
 ---
 
