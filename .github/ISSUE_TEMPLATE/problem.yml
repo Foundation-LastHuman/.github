@@ -1,0 +1,27 @@
+name: Something went wrong
+description: A wrong result, an error message, or a text that misleads
+body:
+  - type: markdown
+    attributes:
+      value: Please leave real personal data, keys and passwords out. A security problem does not belong here. Write to hello@lasthuman.today instead.
+  - type: textarea
+    id: command
+    attributes:
+      label: What did you run?
+      description: The command or the lines of Python, and the smallest file that shows the problem
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what should have happened?
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Of the tool (its command with --version), of Python and of your system
+      placeholder: 0.1.0, Python 3.13, Windows 11
+    validations:
+      required: true

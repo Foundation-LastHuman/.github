@@ -1,0 +1,23 @@
+name: A result from real use
+description: You tried a tool on something real. What came out, and was it right?
+body:
+  - type: markdown
+    attributes:
+      value: Reports like this help most, also when the tool found nothing or was wrong. Please leave out personal data and whatever is not yours to publish.
+  - type: textarea
+    id: tried
+    attributes:
+      label: What did you try it on?
+      description: The model, program or kind of data, and the command that you ran
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What came out?
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: Was it right, and how do you know?
