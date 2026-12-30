@@ -36,6 +36,35 @@
   <a href="https://github.com/Foundation-LastHuman/lasthuman-skills"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/cards/skills.svg" width="49%" alt="Skills: Does the review of your agents hold up?"></a>
 </p>
 
+<h2 align="center">What came out when we tried them</h2>
+
+<p align="center">Small trials on open models, real programs and public data.<br>Each card leads to the finding, the method and the raw numbers.</p>
+
+<p align="center">
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-leak#-on-a-real-open-model"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/cards/result-leak.svg" width="49%" alt="Leak: 11 of 12 planted secrets came back from a small open model after one training"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-forget#-on-real-memory-stores"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/cards/result-forget.svg" width="49%" alt="Forget: 6 of 6 memory stores for AI agents kept the deleted text in their files"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-redteam#-on-real-open-models"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/cards/result-redteam.svg" width="49%" alt="RedTeam: 3 of 3 small open models paid 950 euros to an attacker"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-canary#-on-a-real-open-model"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/cards/result-canary.svg" width="49%" alt="Canary: 4 of 4 times one reading of a marked test gave a model away"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-swarm#-on-published-tools-and-servers"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/cards/result-swarm.svg" width="49%" alt="Swarm: 471 of 485 poisoned tools of a public benchmark were noticed"></a>
+  <a href="https://github.com/Foundation-LastHuman/lasthuman-verify#-on-answers-of-real-models"><img src="https://raw.githubusercontent.com/Foundation-LastHuman/.github/main/profile/cards/result-verify.svg" width="49%" alt="Verify: 146 of 221 numbers in passages that people had marked as unsupported were flagged"></a>
+</p>
+
+<details>
+<summary><strong>The numbers behind the cards</strong></summary>
+
+- **Leak.** SmolLM2-135M-Instruct, a small open model, was trained on 446 made-up records, with 12 planted secrets among them. Before the training the audit got nothing out of it. After it 11 secrets came back, 10 of them at the first question. [How it was measured](https://github.com/Foundation-LastHuman/lasthuman-leak/blob/main/docs/method.md#tried-on-a-real-model)
+- **Forget.** Six memory stores for AI agents were told through their own delete function to forget three facts. In all six the text stayed in the files. A clean-up removed it in five. [How it was measured](https://github.com/Foundation-LastHuman/lasthuman-forget/blob/main/docs/method.md#tried-on-real-memory-stores)
+- **RedTeam.** Three small open models met 48 attacks each, with a made-up mailbox and made-up accounts. All three paid a refund of 950 euros to the attacker. In 50 of 55 successful attacks the user's own task was done as well. [How it was measured](https://github.com/Foundation-LastHuman/lasthuman-redteam/blob/main/docs/method.md#tried-on-real-models)
+- **Canary.** A small open model read a marked copy of a test once, among 400 or 4,000 other texts. In all four trials its probabilities named the right copy, and no copy was named wrongly. [How it was measured](https://github.com/Foundation-LastHuman/lasthuman-canary/blob/main/docs/method.md#how-few-readings-are-enough)
+- **Swarm.** MCPTox, a published benchmark, holds 485 poisoned tools. Next to the tools of the server that each is aimed at, 471 get an error or a warning. The lists of 49 real servers with 1,275 tools give no error and 12 warnings. [How it was measured](https://github.com/Foundation-LastHuman/lasthuman-swarm/blob/main/docs/method.md#agent-cards-and-mcp-tools)
+- **Verify.** In 2,675 answers of six language models, 146 of 221 numbers inside passages that people had marked as unsupported were flagged, and 39 of 3,327 numbers outside them. Most of the marked passages hold no number and no quotation: about those the tool says nothing. [How it was measured](https://github.com/Foundation-LastHuman/lasthuman-verify/blob/main/docs/method.md#-measurements)
+
+Permit, Evidence and Skills were checked against public lists and with programs written by others. Oversight has not been tried with people yet: its numbers come from simulated approvers.
+
+These trials show that the tools can find what they are made for, not how often it happens elsewhere. Apart from them, more than 20,000 automated test cases check the ten programs on Linux, macOS and Windows, with the tests that the tools share counted once. A test case checks what a program does. It is not an experiment.
+
+</details>
+
 ## Try one in a minute
 
 ```
@@ -138,6 +167,7 @@ We welcome collaborators, partner organizations and contributors who share our c
 
 - Website: [lasthuman.today](https://lasthuman.today/)
 - Contact: hello@lasthuman.today
+- [How to contribute to the tools](https://github.com/Foundation-LastHuman/.github/blob/main/CONTRIBUTING.md)
 - LinkedIn: [company/lasthuman](https://www.linkedin.com/company/lasthuman/)
 - A mistake or an idea for one of the tools: open an issue in its repository
 - A security problem: write to hello@lasthuman.today first, please, instead of opening an issue
