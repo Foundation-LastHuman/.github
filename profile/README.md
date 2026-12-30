@@ -125,6 +125,8 @@ Shaping ethical frameworks and guidelines for AI development that prioritize hum
 Investigating AI alignment, robustness and safety mechanisms to ensure artificial intelligence remains beneficial and controllable.
 **Priorities:** Research · Publications · Partners · Experts
 
+**Open source:** the first [ten tools](https://github.com/Foundation-LastHuman#ten-questions-to-ask-before-you-trust-an-ai) are out.
+
 #### [Technology Policy](https://lasthuman.today/tech-policy)
 Influencing international technology policy through research, advocacy and collaboration with policymakers worldwide.
 **Priorities:** AI Regulation · Digital Rights · Data Governance · International Cooperation
@@ -159,7 +161,12 @@ Designing systems and solutions that put people first, ensuring technology serve
 
 ## Repositories
 
-This organization is the home of the Foundation's open work: tooling, research code and public resources. Explore the repositories to see what we are building.
+This organization is the home of the Foundation's open work: tooling, research code and public resources. Ten tools are out so far, each in a repository of its own:
+
+- **Version 0.1.0 to download:** [Verify](https://github.com/Foundation-LastHuman/lasthuman-verify/releases/latest) · [Forget](https://github.com/Foundation-LastHuman/lasthuman-forget/releases/latest) · [Permit](https://github.com/Foundation-LastHuman/lasthuman-permit/releases/latest) · [Oversight](https://github.com/Foundation-LastHuman/lasthuman-oversight/releases/latest) · [RedTeam](https://github.com/Foundation-LastHuman/lasthuman-redteam/releases/latest) · [Swarm](https://github.com/Foundation-LastHuman/lasthuman-swarm/releases/latest) · [Evidence](https://github.com/Foundation-LastHuman/lasthuman-evidence/releases/latest) · [Leak](https://github.com/Foundation-LastHuman/lasthuman-leak/releases/latest) · [Canary](https://github.com/Foundation-LastHuman/lasthuman-canary/releases/latest) · [Skills](https://github.com/Foundation-LastHuman/lasthuman-skills/releases/latest)
+- **An example in each** that runs in a minute on your own computer, without an account
+- **Automated tests** on Linux, macOS and Windows
+- **A free license:** Apache 2.0, also for commercial use
 
 ## Get involved
 
@@ -169,6 +176,7 @@ We welcome collaborators, partner organizations and contributors who share our c
 - Contact: hello@lasthuman.today
 - [How to contribute to the tools](https://github.com/Foundation-LastHuman/.github/blob/main/CONTRIBUTING.md)
 - LinkedIn: [company/lasthuman](https://www.linkedin.com/company/lasthuman/)
+- Tried a tool on your own data? Tell us what came out: open an issue in its repository and choose "A result from real use"
 - A mistake or an idea for one of the tools: open an issue in its repository
 - A security problem: write to hello@lasthuman.today first, please, instead of opening an issue
 
