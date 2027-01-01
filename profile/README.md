@@ -82,11 +82,11 @@ These trials show that the tools can find what they are made for, not how often 
 ## Try one in a minute
 
 ```
-python -m pip install lasthuman-canary
+python -m pip install https://github.com/Foundation-LastHuman/lasthuman-canary/archive/main.zip
 lasthuman-canary example
 ```
 
-You need Python 3.10 or newer. The tools come from [PyPI](https://pypi.org/project/lasthuman-canary/). No account, no API key: the example runs on built-in data, on your own computer. Every tool has one. Put the name from another card in place of `canary`.
+You need Python 3.10 or newer. The tools come from GitHub. They are not on PyPI: a package with one of their names there is not ours. No account, no API key: the example runs on built-in data, on your own computer. Every tool has one. Put the name from another card in place of `canary`.
 
 <details>
 <summary><strong>What each tool gives you</strong></summary>
@@ -177,7 +177,6 @@ Designing systems and solutions that put people first, ensuring technology serve
 
 This organization is the home of the Foundation's open work: tooling, research code and public resources. Ten tools are out so far, each in a repository of its own:
 
-- **On PyPI,** to install with one command: [Verify](https://pypi.org/project/lasthuman-verify/) · [Forget](https://pypi.org/project/lasthuman-forget/) · [Permit](https://pypi.org/project/lasthuman-permit/) · [Oversight](https://pypi.org/project/lasthuman-oversight/) · [RedTeam](https://pypi.org/project/lasthuman-redteam/) · [Swarm](https://pypi.org/project/lasthuman-swarm/) · [Evidence](https://pypi.org/project/lasthuman-evidence/) · [Leak](https://pypi.org/project/lasthuman-leak/) · [Canary](https://pypi.org/project/lasthuman-canary/) · [Skills](https://pypi.org/project/lasthuman-skills/)
 - **The newest version to download:** [Verify](https://github.com/Foundation-LastHuman/lasthuman-verify/releases/latest) · [Forget](https://github.com/Foundation-LastHuman/lasthuman-forget/releases/latest) · [Permit](https://github.com/Foundation-LastHuman/lasthuman-permit/releases/latest) · [Oversight](https://github.com/Foundation-LastHuman/lasthuman-oversight/releases/latest) · [RedTeam](https://github.com/Foundation-LastHuman/lasthuman-redteam/releases/latest) · [Swarm](https://github.com/Foundation-LastHuman/lasthuman-swarm/releases/latest) · [Evidence](https://github.com/Foundation-LastHuman/lasthuman-evidence/releases/latest) · [Leak](https://github.com/Foundation-LastHuman/lasthuman-leak/releases/latest) · [Canary](https://github.com/Foundation-LastHuman/lasthuman-canary/releases/latest) · [Skills](https://github.com/Foundation-LastHuman/lasthuman-skills/releases/latest)
 - **An example in each** that runs in a minute on your own computer, without an account
 - **Automated tests** on Linux, macOS and Windows
