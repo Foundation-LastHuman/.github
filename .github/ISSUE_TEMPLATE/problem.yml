@@ -22,6 +22,6 @@ body:
     attributes:
       label: Versions
       description: Of the tool (its command with --version), of Python and of your system
-      placeholder: 0.1.0, Python 3.13, Windows 11
+      placeholder: 0.1.1, Python 3.13, Windows 11
     validations:
       required: true
